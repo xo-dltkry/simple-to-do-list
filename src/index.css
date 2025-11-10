@@ -1,0 +1,84 @@
+body {
+  background-color: rgb(25, 25, 25);
+}
+
+.to-do-list {
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  margin-top: 100px;
+}
+
+h1 {
+  font-size: 4rem;
+  color: white;
+}
+
+button {
+  font-size: 1.7rem;
+  font-weight: bold;
+  padding: 11px 20px;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  transition: background-color 0.5s ease;
+  cursor: pointer;
+}
+
+.add-button {
+  background-color: hsla(120, 50%, 39%, 0.76);
+}
+
+.add-button:hover {
+  background-color: hsla(120, 50%, 29%, 0.895);
+}
+
+.delete-button {
+  background-color: hsla(0, 81%, 50%, 0.863);
+}
+
+.delete-button:hover {
+  background-color: hsla(0, 81%, 40%, 0.863);
+}
+
+.move-button {
+  background-color: hsla(195, 78%, 32%, 0.863);
+}
+
+.move-button:hover {
+  background-color: hsla(195, 78%, 22%, 0.863);
+}
+
+ol {
+  padding: 0;
+}
+
+input[type="text"] {
+  font-size: 1.6rem;
+  padding: 10px;
+  border: 2px solid gainsboro;
+  border-radius: 5px;
+  color: hsla(0, 0%, 9%, 0.87)
+}
+
+li {
+  font-size: 2rem;
+  font-weight: bold;
+  padding: 15px;
+  display: flex;
+  align-items: center;
+  margin: 10px;
+  background-color: rgba(230, 229, 229, 0.619);
+  border: 3px solid hsla(0, 0%, 85%, 0.76);
+  border-radius: 5px;
+}
+
+.text {
+  flex: 1;
+  color: rgb(27, 27, 27)
+}
+
+.delete-button, .move-button {
+  margin: 3px;
+  font-size: 1.4rem;
+  margin-left: 10px;
+}
